@@ -1,3 +1,16 @@
+@font-face {
+  font-family: "Shippori Mincho";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ShipporiMincho-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Shippori Mincho";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/ShipporiMincho-600.woff2") format("woff2");
+}
+
 :root {
   --paper: #f5f1e6;
   --ink: #2a2824;

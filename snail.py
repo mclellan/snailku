@@ -24,7 +24,7 @@ SITE_URL = "https://snailku.com"
 SITE_NAME = "snailku"
 TAGLINE = "haikus for gastropals"
 
-SNAIL_SVG = """<svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" rx="10" fill="var(--seal)"/><rect x="14" y="14" width="72" height="72" rx="6" fill="none" stroke="var(--paper)" stroke-width="3"/><text x="50" y="70" text-anchor="middle" font-family="Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, serif" font-weight="600" font-size="56" fill="var(--paper)">蝸</text></svg>"""
+SNAIL_SVG = """<svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" rx="10" fill="var(--seal)"/><rect x="14" y="14" width="72" height="72" rx="6" fill="none" stroke="var(--paper)" stroke-width="3"/><path fill="var(--paper)" d="M65.7 24.7Q65.8 24.4 66.1 23.9Q66.4 23.5 66.6 23.2Q66.8 23 67 23Q67.4 23 68.7 24Q70.1 24.9 71.3 26Q72.4 27 72.4 27.4Q71.8 28.3 69.9 28.5V45.1H70.6L71.3 43.9Q71.4 43.7 71.6 43.4Q71.8 43 72 42.9Q72.2 42.7 72.4 42.7Q73 42.7 74.6 44.5Q76.3 46.3 76.3 46.9Q76 47.3 75.5 47.6Q74.9 47.9 74.2 48V71.3Q74.2 74.1 72.9 75.4Q71.6 76.7 67.8 76.9Q67.8 75.1 66.7 73.9Q65.6 72.7 62.3 72.2V71.5Q66.4 71.7 68.5 71.7Q69.1 71.7 69.3 71.5Q69.6 71.3 69.6 70.9V46.8H49.7V61.4Q49.8 68.6 50.2 75.1Q49.8 75.8 48.5 76.4Q47.3 77 45.9 77Q45.3 77 44.9 76.7Q44.5 76.3 44.5 75.8Q44.8 72.4 44.9 69.2Q45.1 65.9 45.2 60.7V42.9L49.1 44.7V35.8Q49.1 28.5 48.4 23.9L54.1 26.3H64.7ZM27.5 72.6Q27.2 73.7 26.2 74L23.7 68Q26.3 67.7 32.1 66.5V54.6H30.1V56.8Q30.1 57.2 29 57.7Q27.9 58.2 26.8 58.2Q26.3 58.2 26.1 57.9Q25.8 57.5 25.8 57.1Q26 54.2 26.2 49.2V44.6Q26.2 37.3 25.4 32.7L30.4 34.9H32.1Q32.1 27.7 31.4 23.1Q35 24.1 36.4 24.7Q37.8 25.2 37.8 25.6Q37.8 25.9 37.4 26.1L36.4 26.7V34.9H38.3L39.3 33.7Q39.4 33.5 39.8 33Q40.3 32.6 40.7 32.6Q41 32.6 42.1 33.3Q43.1 34 44 34.8Q44.9 35.6 44.9 36Q44.4 36.7 42.9 37V43.3Q43.1 51.2 43.3 55.5Q43 56 41.8 56.6Q40.6 57.1 39.6 57.1H38.9V54.6H36.4V65.6L39.7 64.8Q39.3 62.3 38.3 58.9L39 58.7Q41.9 61 43.2 63.5Q44.5 66 44.5 68.2Q44.5 69.9 43.9 70.9Q43.2 71.9 42.1 71.9Q41.1 71.9 40.2 70.8Q40.3 70.5 40.3 69.7Q40.3 68.2 40 66.3Q34.1 69.5 27.5 72.6ZM65.3 28H53.6V45.1H57.7V43.9Q57.7 36.5 57 31.9L61.9 34.1H65.3ZM65.3 35.7H61.5V45.1H65.3ZM32.6 36.5H30.1V52.9H32.6ZM36 36.5V52.9H38.9V36.5ZM62.5 50.8Q62.6 50.6 62.8 50.3Q63.1 50 63.3 49.8Q63.5 49.6 63.7 49.6Q64.3 49.6 65.9 51Q67.5 52.5 67.5 53.1Q67.1 53.7 65.8 54V58.3Q66 63.5 66.2 66.6Q65.9 67 64.7 67.5Q63.6 68 62.6 68Q62.2 68 62 67.7Q61.8 67.3 61.8 66.9Q61.9 66.7 62.1 66V64.9H57.2V66Q57.2 66.6 57.3 67Q57.3 67.5 57.3 67.7Q57.2 68.2 56.1 68.7Q55 69.3 53.8 69.3Q53.5 69.3 53.2 68.9Q53 68.6 53 68.1Q53.2 66 53.3 62.9V59.7Q53.3 53.6 52.7 49.9L57.5 52H61.6ZM57.2 53.6V63.3H62.1V53.6Z"/></svg>"""
 
 
 # ---------------------------------------------------------------- content
@@ -106,9 +106,7 @@ def page(title: str, body: str, *, path: str, current: str = "", description: st
 <link rel="canonical" href="{SITE_URL}{path}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&display=swap">
+<link rel="preload" href="/fonts/ShipporiMincho-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(description)}">
