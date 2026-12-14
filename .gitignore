@@ -1,0 +1,5 @@
+_site/
+__pycache__/
+# raw WordPress export: contains commenter emails/IPs, keep it out of the repo
+old-wordpress/
+.claude/
