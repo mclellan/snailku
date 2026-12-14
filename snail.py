@@ -24,7 +24,7 @@ SITE_URL = "https://snailku.com"
 SITE_NAME = "snailku"
 TAGLINE = "haikus for gastropals"
 
-SNAIL_SVG = """<svg viewBox="0 0 64 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M31 21a2 2 0 0 1 4 0a4 4 0 0 1-8 0a6 6 0 0 1 12 0a8 8 0 0 1-16 0a10 10 0 0 1 20 0a12 12 0 0 1-24 0"/><path d="M7 34c4 0 6-1 12-1h27c5 0 8-2 9-6l2-10M55 26l6-8"/><circle cx="57" cy="15" r="1.4" fill="currentColor" stroke="none"/><circle cx="62" cy="16.5" r="1.4" fill="currentColor" stroke="none"/></svg>"""
+SNAIL_SVG = """<svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="88" height="88" rx="10" fill="var(--seal)"/><rect x="14" y="14" width="72" height="72" rx="6" fill="none" stroke="var(--paper)" stroke-width="3"/><text x="50" y="70" text-anchor="middle" font-family="Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, serif" font-weight="600" font-size="56" fill="var(--paper)">蝸</text></svg>"""
 
 
 # ---------------------------------------------------------------- content
@@ -106,6 +106,9 @@ def page(title: str, body: str, *, path: str, current: str = "", description: st
 <link rel="canonical" href="{SITE_URL}{path}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&display=swap">
 <link rel="stylesheet" href="/style.css">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(description)}">
