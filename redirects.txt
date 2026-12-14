@@ -12,3 +12,4 @@
 /snailku-a-primer/ /about/
 /contact/ /about/#contact
 /latest/ /
+/guest-1/ /archive/
